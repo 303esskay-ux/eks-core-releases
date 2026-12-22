@@ -1,3 +1,3 @@
 # Neueste Version
 
-v0.8.0, gebaut am 2026-12-19
+v0.9.0, gebaut am 2026-12-22
